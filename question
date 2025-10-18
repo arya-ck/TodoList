@@ -1,0 +1,6 @@
+Todo list
+webpage with
+    add Todo list button -> popup (title, date)
+    list of todos sorted by date
+        - delete button (refresh and show updated list)
+        - checkbox (indicates done) no delete, style the todo to indicate completed

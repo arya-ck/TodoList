@@ -1,0 +1,13 @@
+<div class="header">
+    <div class="header-left">
+        <h1>TODO List</h1>
+    </div>
+    <div class="header-right">
+        <button (click)="displayAddModal()">+</button>
+    </div>
+</div>
+<app-todo-item [list]="list" (deleteEvent)="removeFromList($event)" (doneEvent)="markAsDone($event)"></app-todo-item>
+
+@if (showAddModal) {
+    <app-add-todo (addEvent)="addItemToList($event)" (cancelEvent)="showAddModal=false"></app-add-todo>
+}

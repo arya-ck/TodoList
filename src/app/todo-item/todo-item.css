@@ -1,0 +1,20 @@
+.todo-list-container {
+    width: 50rem;
+    max-width: 50rem;
+}
+.todo-list-container thead {
+    border-bottom: .1rem solid black;
+    padding: .2rem;
+}
+.todo-list-container th {
+    text-align: center;
+}
+.todo-list-container tbody tr:nth-child(odd) {
+    background-color: #f2f2f2;
+}
+.todo-list-container tbody td, .todo-list-container thead th {
+    padding: .4rem;
+}
+.done {
+    text-decoration: line-through;
+}

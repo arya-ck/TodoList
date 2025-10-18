@@ -1,0 +1,34 @@
+<div class="add-todo-modal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+        <div class="modal-body">
+            <form name="addForm" #addForm="ngForm">
+                <div class="form-row">
+                    <h2>Add TODO</h2>
+                </div>
+                <div class="form-row">
+                    <div class="form-left">
+                        <label>Title</label>
+                    </div>
+                    <div class="form-right">
+                        <input name="title" type="text" [(ngModel)]="item.title" required />
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-left">
+                        <label>Date</label>
+                    </div>
+                    <div class="form-right">
+                        <input name="date" type="date" [(ngModel)]="item.date" required />
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="modal-footer">
+            <div class="button-row">
+                <button (click)="addEvent.emit(item)" [disabled]="!addForm.form.valid">Add to list</button>
+                <button (click)="cancelEvent.emit()">Cancel</button>
+            </div>
+        </div>
+    </div>
+</div>

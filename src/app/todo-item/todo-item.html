@@ -1,0 +1,26 @@
+<table class="todo-list-container">
+    <thead>
+        <tr>
+            <th width="10px"></th>
+            <th colspan="6">Item list</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for(item of list; track item.id){
+            <tr width="10px" class="todo-item">
+                <td>
+                    <input type="checkbox" [(ngModel)]="item.done" (click)="doneEvent.emit(item.id)" />
+                </td>
+                <td colspan="6" [class.done]="item.done">{{item.title}} by <b>{{item.date | date}}</b></td>
+                <td width="50px">
+                    <button (click)="deleteEvent.emit(item.id)" [disabled]="item.done">Delete</button>
+                </td>
+            </tr>
+        } @empty {
+            <tr>
+                <!-- <td width="10px"></td> -->
+                <td colspan="7">No items in the list</td>
+            </tr>
+        }
+    <tbody>
+</table>
